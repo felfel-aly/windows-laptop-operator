@@ -1,25 +1,23 @@
-# FELFEL Friends Kit — AI control of your own Windows laptop
+# FELFEL Friends Kit 2.0 — ordinary ChatGPT laptop control
 
-**[Start here: complete setup guide](FELFEL-Friends-Kit/START-HERE.md)**
+**[Download the complete 2.0 kit](FELFEL-Friends-Kit-v2.zip)** · **[Start here](FELFEL-Friends-Kit-v2/START-HERE.md)** · **[2.0 upgrade guide and master prompt](FELFEL-Friends-Kit-v2/UPGRADE.md)**
 
-**[Download the complete kit ZIP](FELFEL-Friends-Kit.zip)**
+The new operator adds verified-capability routing, bounded error recovery, two-lane dependency planning, digest-only evidence receipts, desktop preflight, planning-only local Ollama, and Swarm Console 2.0. It works with ordinary ChatGPT and authorized connectors; no Codex, Claude, or paid API is required for the core setup.
 
-This distribution includes the newer Windows Laptop Operator skill with the optional Swarm Console, three companion skills, and copy-and-paste instructions. You must authorize your own computer with your own account.
-
-| Resource | Link |
+| Resource | 2.0 |
 |---|---|
-| Setup and verification | [START-HERE.md](FELFEL-Friends-Kit/START-HERE.md) |
-| Eight operating prompts | [PROMPTS.md](FELFEL-Friends-Kit/PROMPTS.md) |
-| Plugins and skills | [PLUGINS-AND-SKILLS.md](FELFEL-Friends-Kit/PLUGINS-AND-SKILLS.md) |
-| Example private project configuration | [PROJECT-CONFIG.example.json](FELFEL-Friends-Kit/PROJECT-CONFIG.example.json) |
-| Tests and limitations | [VALIDATION.md](FELFEL-Friends-Kit/VALIDATION.md) |
-| Checksums | [SHA256SUMS.txt](FELFEL-Friends-Kit/SHA256SUMS.txt) |
+| Operator skill | [skill.zip](FELFEL-Friends-Kit-v2/skills/windows-laptop-operator/skill.zip) |
+| Companion orchestration skill | [skill.zip](FELFEL-Friends-Kit-v2/skills/orchestrating-chatgpt/skill.zip) |
+| Companion capability maintenance skill | [skill.zip](FELFEL-Friends-Kit-v2/skills/improving-chatgpt-capabilities/skill.zip) |
+| Companion security review skill | [skill.zip](FELFEL-Friends-Kit-v2/skills/security-assurance-review/skill.zip) |
+| Copy-and-paste prompts | [PROMPTS.md](FELFEL-Friends-Kit-v2/PROMPTS.md) |
+| Plugin and skill inventory | [PLUGINS-AND-SKILLS.md](FELFEL-Friends-Kit-v2/PLUGINS-AND-SKILLS.md) |
+| Configuration template | [PROJECT-CONFIG.example.json](FELFEL-Friends-Kit-v2/PROJECT-CONFIG.example.json) |
+| Verification and limitations | [VALIDATION.md](FELFEL-Friends-Kit-v2/VALIDATION.md) |
+| SHA-256 checksums | [SHA256SUMS.txt](FELFEL-Friends-Kit-v2/SHA256SUMS.txt) |
 
-## Individual skill downloads
+Upload skills individually and authorize your own device. The package does not include private enrollment, credentials, project registries, activation metadata, or live automations. The control plane is advisory, not an autonomous task dispatcher. The updated operator passed 46 Windows regression tests and a 54-file privacy scan.
 
-- [Windows Laptop Operator](FELFEL-Friends-Kit/skills/windows-laptop-operator/skill.zip)
-- [Orchestrating ChatGPT](FELFEL-Friends-Kit/skills/orchestrating-chatgpt/skill.zip)
-- [Improving ChatGPT Capabilities](FELFEL-Friends-Kit/skills/improving-chatgpt-capabilities/skill.zip)
-- [Security Assurance Review](FELFEL-Friends-Kit/skills/security-assurance-review/skill.zip)
+## Previous distribution (preserved)
 
-Upload each skill ZIP separately where skill import is available. Do not upload the whole kit as one skill. No credentials, remote-access enrollment, private projects, or live automations are included. The source-code baseline remains on [main](https://github.com/felfel-aly/windows-laptop-operator/tree/main). This branch is the portable distribution, separate from the baseline's strict source inventory.
+[Version 1 kit ZIP](FELFEL-Friends-Kit.zip) · [Version 1 files](FELFEL-Friends-Kit/) · [Original source baseline](https://github.com/felfel-aly/windows-laptop-operator/tree/main)
