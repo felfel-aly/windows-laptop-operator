@@ -1,5 +1,9 @@
 # Windows Laptop Operator
 
+## Complete FELFEL Friends Kit
+
+**[Get the complete setup kit](https://github.com/felfel-aly/windows-laptop-operator/tree/friends-kit)** — four installable skills, setup instructions, eight prompts, plugin inventory, configuration template and validation report. [Download ZIP](https://github.com/felfel-aly/windows-laptop-operator/raw/refs/heads/friends-kit/FELFEL-Friends-Kit.zip). The distribution branch keeps the source inventory on `main` unchanged.
+
 A reusable skill and small Windows helper runtime for working with local projects, files, Git, task processes, and desktop applications through an **already authorized connector**.
 
 The skill tells an agent how to choose tools, inspect current state, carry out a scoped task, and verify the result. The optional Python runtime batches related operations over standard input/output. PowerShell helpers provide Windows UI Automation and guarded GUI fallback where the host permits them.
