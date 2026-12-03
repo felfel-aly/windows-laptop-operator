@@ -1,0 +1,11 @@
+{
+  "device_name": "MY-LAPTOP",
+  "connector": "Remote Desktop Commander",
+  "timezone": "America/New_York",
+  "authorized_roots": ["REPLACE_WITH_YOUR_OWN_TEST_OR_PROJECT_PATH"],
+  "projects": [],
+  "allowed_actions": ["scoped_read", "authorized_reversible_edit", "focused_test"],
+  "approval_required": ["destructive_change", "credential_access", "new_provider_connection", "security_change", "purchase", "publication", "communication", "financial_action"],
+  "schedule": {"enabled": false, "cadence": null},
+  "verification": {"require_device_identity": true, "require_readback": true, "require_test_evidence": true}
+}
