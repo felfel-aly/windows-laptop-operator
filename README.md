@@ -1,8 +1,8 @@
 # Windows Laptop Operator
 
-## Complete FELFEL Friends Kit
+## Complete FELFEL Friends Kit 2.0
 
-**[Get the complete setup kit](https://github.com/felfel-aly/windows-laptop-operator/tree/friends-kit)** — four installable skills, setup instructions, eight prompts, plugin inventory, configuration template and validation report. [Download ZIP](https://github.com/felfel-aly/windows-laptop-operator/raw/refs/heads/friends-kit/FELFEL-Friends-Kit.zip). The distribution branch keeps the source inventory on `main` unchanged.
+**[Get the complete setup kit](https://github.com/felfel-aly/windows-laptop-operator/tree/friends-kit)** — four installable skills, setup instructions, nine prompts, plugin inventory, configuration template and validation report. The updated operator includes capability-aware routing, recovery, evidence receipts and Swarm Console 2.0. [Download ZIP](https://github.com/felfel-aly/windows-laptop-operator/raw/refs/heads/friends-kit/FELFEL-Friends-Kit-v2.zip). The distribution branch keeps the source inventory on `main` unchanged.
 
 A reusable skill and small Windows helper runtime for working with local projects, files, Git, task processes, and desktop applications through an **already authorized connector**.
 
